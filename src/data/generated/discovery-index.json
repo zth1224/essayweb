@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T19:53:20.521Z",
+  "generatedAt": "2026-12-15T23:38:44.889Z",
   "fields": [
     {
       "fieldId": "embodied-intelligence",
-      "generatedAt": "2026-12-14T19:53:20.521Z",
+      "generatedAt": "2026-12-15T23:38:44.889Z",
       "retainedDays": 730,
       "candidateCount": 2000,
       "featuredCount": 13,
@@ -14,18 +14,18 @@
       "sources": {
         "arxiv": {
           "state": "ok",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 4050
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 4065
         },
         "semantic-scholar": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 1376,
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 1354,
           "message": "Semantic Scholar unavailable (429)"
         },
         "openreview": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
           "recordCount": 0,
           "message": "OpenReview unavailable (403)"
         }
@@ -33,9 +33,9 @@
     },
     {
       "fieldId": "cs-ai",
-      "generatedAt": "2026-12-14T19:53:20.521Z",
+      "generatedAt": "2026-12-15T23:38:44.889Z",
       "retainedDays": 730,
-      "candidateCount": 1758,
+      "candidateCount": 1789,
       "featuredCount": 3,
       "libraryMatchCount": 7,
       "seedCount": 0,
@@ -43,18 +43,18 @@
       "sources": {
         "arxiv": {
           "state": "ok",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 2019
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 2059
         },
         "semantic-scholar": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 1143,
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 1125,
           "message": "Semantic Scholar unavailable (429)"
         },
         "openreview": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
           "recordCount": 0,
           "message": "OpenReview unavailable (403)"
         }
@@ -62,9 +62,9 @@
     },
     {
       "fieldId": "cs-cl",
-      "generatedAt": "2026-12-14T19:53:20.521Z",
+      "generatedAt": "2026-12-15T23:38:44.889Z",
       "retainedDays": 730,
-      "candidateCount": 1849,
+      "candidateCount": 1845,
       "featuredCount": 8,
       "libraryMatchCount": 10,
       "seedCount": 0,
@@ -72,18 +72,18 @@
       "sources": {
         "arxiv": {
           "state": "ok",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 2229
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 2228
         },
         "semantic-scholar": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 1108,
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 1096,
           "message": "Semantic Scholar unavailable (429)"
         },
         "openreview": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
           "recordCount": 0,
           "message": "OpenReview unavailable (403)"
         }
@@ -91,9 +91,9 @@
     },
     {
       "fieldId": "cs-cv",
-      "generatedAt": "2026-12-14T19:53:20.521Z",
+      "generatedAt": "2026-12-15T23:38:44.889Z",
       "retainedDays": 730,
-      "candidateCount": 1389,
+      "candidateCount": 1376,
       "featuredCount": 1,
       "libraryMatchCount": 14,
       "seedCount": 0,
@@ -101,18 +101,18 @@
       "sources": {
         "arxiv": {
           "state": "ok",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 1475
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 1467
         },
         "semantic-scholar": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 883,
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 856,
           "message": "Semantic Scholar unavailable (429)"
         },
         "openreview": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
           "recordCount": 0,
           "message": "OpenReview unavailable (403)"
         }
@@ -120,9 +120,9 @@
     },
     {
       "fieldId": "cs-lg",
-      "generatedAt": "2026-12-14T19:53:20.521Z",
+      "generatedAt": "2026-12-15T23:38:44.889Z",
       "retainedDays": 730,
-      "candidateCount": 1860,
+      "candidateCount": 1892,
       "featuredCount": 5,
       "libraryMatchCount": 10,
       "seedCount": 0,
@@ -130,18 +130,18 @@
       "sources": {
         "arxiv": {
           "state": "ok",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 2528
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 2567
         },
         "semantic-scholar": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
-          "recordCount": 1245,
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
+          "recordCount": 1224,
           "message": "Semantic Scholar unavailable (429)"
         },
         "openreview": {
           "state": "degraded",
-          "fetchedAt": "2026-12-14T19:53:20.521Z",
+          "fetchedAt": "2026-12-15T23:38:44.889Z",
           "recordCount": 0,
           "message": "OpenReview unavailable (403)"
         }
